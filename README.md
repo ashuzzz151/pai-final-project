@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/414a743a-3c63-402c-b9e2-f0d80629912c
 
 ![The SMS Paradox: Safe Clinic Overbooking Thumbnail](./video-studio/out/thumbnail-6k.png)
 
-[![Stanford Probability for AI](https://img.shields.io/badge/Stanford-Probability%20for%20AI-8C1515?style=flat-square)](https://online.stanford.edu/)
+[![Stanford Probability for AI](https://img.shields.io/badge/Stanford-Probability%20for%20AI-8C1515?style=flat-square)](https://pai.stanford.edu/)
 [![React + TypeScript](https://img.shields.io/badge/React-TypeScript%20%2B%20Vite-2563EB?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Remotion](https://img.shields.io/badge/Video-Remotion-0F172A?style=flat-square)](https://www.remotion.dev/)
