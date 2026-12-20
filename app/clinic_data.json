@@ -1,0 +1,489 @@
+{
+  "dataset": {
+    "name": "Medical Appointment No Shows (Vit\u00f3ria, Brazil, May 2016)",
+    "source_url": "https://www.kaggle.com/datasets/joniarroba/noshowappointments",
+    "license": "CC0: Public Domain",
+    "raw_rows": 110527,
+    "removed_negative_lead_days": 5,
+    "cleaned_rows": 110522,
+    "train_rows": 88417,
+    "test_rows": 22105
+  },
+  "prior_guess": {
+    "confidence_pct": 75,
+    "overall_range": [
+      0.2,
+      0.25
+    ],
+    "lead_time_direction": "Longer booking lead times increase no-shows",
+    "sms_effect": "SMS reminders cut no-show probability roughly in half"
+  },
+  "train": {
+    "overall": {
+      "n": 88417,
+      "no_shows": 17851,
+      "shows": 70566,
+      "raw_rate": 0.20189556307045026,
+      "alpha": 17852.0,
+      "beta": 70567.0,
+      "posterior_mean": 0.20190230606543844,
+      "ci_95_low": 0.19926254831767953,
+      "ci_95_high": 0.20455487476894596
+    },
+    "sms_unstratified": {
+      "0": {
+        "n": 60032,
+        "no_shows": 10024,
+        "shows": 50008,
+        "raw_rate": 0.1669776119402985,
+        "alpha": 10025.0,
+        "beta": 50009.0,
+        "posterior_mean": 0.16698870639970684,
+        "ci_95_low": 0.16401573680822756,
+        "ci_95_high": 0.16998270747024002
+      },
+      "1": {
+        "n": 28385,
+        "no_shows": 7827,
+        "shows": 20558,
+        "raw_rate": 0.2757442311079796,
+        "alpha": 7828.0,
+        "beta": 20559.0,
+        "posterior_mean": 0.2757600310001057,
+        "ci_95_low": 0.27057632571168355,
+        "ci_95_high": 0.2809736864172028
+      }
+    },
+    "buckets": {
+      "0 days": {
+        "n": 30851,
+        "no_shows": 1434,
+        "shows": 29417,
+        "raw_rate": 0.046481475478914784,
+        "alpha": 1435.0,
+        "beta": 29418.0,
+        "posterior_mean": 0.04651087414513986,
+        "ci_95_low": 0.04418907395463066,
+        "ci_95_high": 0.048888359030491525,
+        "share": 0.3489261114943959,
+        "sms_rate": 0.0
+      },
+      "1-7 days": {
+        "n": 25747,
+        "no_shows": 6217,
+        "shows": 19530,
+        "raw_rate": 0.2414650250514623,
+        "alpha": 6218.0,
+        "beta": 19531.0,
+        "posterior_mean": 0.24148510621771718,
+        "ci_95_low": 0.23627672052219087,
+        "ci_95_high": 0.24673154360733246,
+        "share": 0.29119965617471755,
+        "sms_rate": 0.3587990833883559
+      },
+      "8-30 days": {
+        "n": 23517,
+        "no_shows": 7460,
+        "shows": 16057,
+        "raw_rate": 0.31721733214270526,
+        "alpha": 7461.0,
+        "beta": 16058.0,
+        "posterior_mean": 0.31723287554742974,
+        "ci_95_low": 0.31129975556804035,
+        "ci_95_high": 0.3231954625567175,
+        "share": 0.2659782620989176,
+        "sms_rate": 0.5961219543309095
+      },
+      "30+ days": {
+        "n": 8302,
+        "no_shows": 2740,
+        "shows": 5562,
+        "raw_rate": 0.33004095398699107,
+        "alpha": 2741.0,
+        "beta": 5563.0,
+        "posterior_mean": 0.33008188824662815,
+        "ci_95_low": 0.3200074695582181,
+        "ci_95_high": 0.3402338398134651,
+        "share": 0.09389597023196897,
+        "sms_rate": 0.6176824861479162
+      }
+    },
+    "cells": {
+      "0 days|sms=0": {
+        "lead_bucket": "0 days",
+        "sms_received": 0,
+        "share_of_train": 0.3489261114943959,
+        "n": 30851,
+        "no_shows": 1434,
+        "shows": 29417,
+        "raw_rate": 0.046481475478914784,
+        "alpha": 1435.0,
+        "beta": 29418.0,
+        "posterior_mean": 0.04651087414513986,
+        "ci_95_low": 0.04418907395463066,
+        "ci_95_high": 0.048888359030491525
+      },
+      "0 days|sms=1": {
+        "lead_bucket": "0 days",
+        "sms_received": 1,
+        "share_of_train": 0.0,
+        "n": 0,
+        "no_shows": 0,
+        "shows": 0,
+        "raw_rate": 0.0,
+        "alpha": 1.0,
+        "beta": 1.0,
+        "posterior_mean": 0.5,
+        "ci_95_low": 0.025020850708923792,
+        "ci_95_high": 0.9758131776480403
+      },
+      "1-7 days|sms=0": {
+        "lead_bucket": "1-7 days",
+        "sms_received": 0,
+        "share_of_train": 0.1867174864562245,
+        "n": 16509,
+        "no_shows": 4022,
+        "shows": 12487,
+        "raw_rate": 0.24362468956326852,
+        "alpha": 4023.0,
+        "beta": 12488.0,
+        "posterior_mean": 0.24365574465507844,
+        "ci_95_low": 0.23713744330724976,
+        "ci_95_high": 0.2502328760738166
+      },
+      "1-7 days|sms=1": {
+        "lead_bucket": "1-7 days",
+        "sms_received": 1,
+        "share_of_train": 0.10448216971849306,
+        "n": 9238,
+        "no_shows": 2195,
+        "shows": 7043,
+        "raw_rate": 0.2376055423251786,
+        "alpha": 2196.0,
+        "beta": 7044.0,
+        "posterior_mean": 0.23766233766233766,
+        "ci_95_low": 0.2290379750885132,
+        "ci_95_high": 0.24639426905222508
+      },
+      "8-30 days|sms=0": {
+        "lead_bucket": "8-30 days",
+        "sms_received": 0,
+        "share_of_train": 0.10742278068697196,
+        "n": 9498,
+        "no_shows": 3377,
+        "shows": 6121,
+        "raw_rate": 0.35554853653400714,
+        "alpha": 3378.0,
+        "beta": 6122.0,
+        "posterior_mean": 0.35557894736842105,
+        "ci_95_low": 0.3459826013993408,
+        "ci_95_high": 0.3652329016248052
+      },
+      "8-30 days|sms=1": {
+        "lead_bucket": "8-30 days",
+        "sms_received": 1,
+        "share_of_train": 0.15855548141194567,
+        "n": 14019,
+        "no_shows": 4083,
+        "shows": 9936,
+        "raw_rate": 0.29124759255296384,
+        "alpha": 4084.0,
+        "beta": 9937.0,
+        "posterior_mean": 0.291277369659796,
+        "ci_95_low": 0.2837853890616331,
+        "ci_95_high": 0.29882576120745175
+      },
+      "30+ days|sms=0": {
+        "lead_bucket": "30+ days",
+        "sms_received": 0,
+        "share_of_train": 0.03589807389981565,
+        "n": 3174,
+        "no_shows": 1191,
+        "shows": 1983,
+        "raw_rate": 0.3752362948960302,
+        "alpha": 1192.0,
+        "beta": 1984.0,
+        "posterior_mean": 0.37531486146095716,
+        "ci_95_low": 0.3585533346516632,
+        "ci_95_high": 0.39222513020270605
+      },
+      "30+ days|sms=1": {
+        "lead_bucket": "30+ days",
+        "sms_received": 1,
+        "share_of_train": 0.05799789633215332,
+        "n": 5128,
+        "no_shows": 1549,
+        "shows": 3579,
+        "raw_rate": 0.30206708268330734,
+        "alpha": 1550.0,
+        "beta": 3580.0,
+        "posterior_mean": 0.30214424951267055,
+        "ci_95_low": 0.28965371071949586,
+        "ci_95_high": 0.3147809137005289
+      }
+    }
+  },
+  "test_evaluation": {
+    "baseline_overall": {
+      "n": 22105,
+      "log10_likelihood": -4829.08,
+      "mean_log10_likelihood": -0.21846,
+      "brier_score": 0.16114,
+      "average_gap": 0.10849,
+      "calibration_status": "underconfident",
+      "calibration_bins": [
+        {
+          "key": "0 days|sms=0",
+          "label": "0 days, No SMS",
+          "lead_bucket": "0 days",
+          "sms_received": 0,
+          "n": 7712,
+          "observed_no_shows": 358,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.04642,
+          "gap": 0.15548
+        },
+        {
+          "key": "1-7 days|sms=0",
+          "label": "1-7 days, No SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 0,
+          "n": 4128,
+          "observed_no_shows": 1006,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.2437,
+          "gap": 0.0418
+        },
+        {
+          "key": "1-7 days|sms=1",
+          "label": "1-7 days, SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 1,
+          "n": 2310,
+          "observed_no_shows": 549,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.23766,
+          "gap": 0.03576
+        },
+        {
+          "key": "8-30 days|sms=0",
+          "label": "8-30 days, No SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 0,
+          "n": 2374,
+          "observed_no_shows": 844,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.35552,
+          "gap": 0.15362
+        },
+        {
+          "key": "8-30 days|sms=1",
+          "label": "8-30 days, SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 1,
+          "n": 3505,
+          "observed_no_shows": 1021,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.2913,
+          "gap": 0.0894
+        },
+        {
+          "key": "30+ days|sms=0",
+          "label": "30+ days, No SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 0,
+          "n": 794,
+          "observed_no_shows": 298,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.37531,
+          "gap": 0.17341
+        },
+        {
+          "key": "30+ days|sms=1",
+          "label": "30+ days, SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 1,
+          "n": 1282,
+          "observed_no_shows": 387,
+          "predicted_prob": 0.2019,
+          "observed_rate": 0.30187,
+          "gap": 0.09997
+        }
+      ]
+    },
+    "naive_sms_only": {
+      "n": 22105,
+      "log10_likelihood": -4755.05,
+      "mean_log10_likelihood": -0.21511,
+      "brier_score": 0.15856,
+      "average_gap": 0.09208,
+      "calibration_status": "underconfident",
+      "calibration_bins": [
+        {
+          "key": "0 days|sms=0",
+          "label": "0 days, No SMS",
+          "lead_bucket": "0 days",
+          "sms_received": 0,
+          "n": 7712,
+          "observed_no_shows": 358,
+          "predicted_prob": 0.16699,
+          "observed_rate": 0.04642,
+          "gap": 0.12057
+        },
+        {
+          "key": "1-7 days|sms=0",
+          "label": "1-7 days, No SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 0,
+          "n": 4128,
+          "observed_no_shows": 1006,
+          "predicted_prob": 0.16699,
+          "observed_rate": 0.2437,
+          "gap": 0.07671
+        },
+        {
+          "key": "1-7 days|sms=1",
+          "label": "1-7 days, SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 1,
+          "n": 2310,
+          "observed_no_shows": 549,
+          "predicted_prob": 0.27576,
+          "observed_rate": 0.23766,
+          "gap": 0.0381
+        },
+        {
+          "key": "8-30 days|sms=0",
+          "label": "8-30 days, No SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 0,
+          "n": 2374,
+          "observed_no_shows": 844,
+          "predicted_prob": 0.16699,
+          "observed_rate": 0.35552,
+          "gap": 0.18853
+        },
+        {
+          "key": "8-30 days|sms=1",
+          "label": "8-30 days, SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 1,
+          "n": 3505,
+          "observed_no_shows": 1021,
+          "predicted_prob": 0.27576,
+          "observed_rate": 0.2913,
+          "gap": 0.01554
+        },
+        {
+          "key": "30+ days|sms=0",
+          "label": "30+ days, No SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 0,
+          "n": 794,
+          "observed_no_shows": 298,
+          "predicted_prob": 0.16699,
+          "observed_rate": 0.37531,
+          "gap": 0.20833
+        },
+        {
+          "key": "30+ days|sms=1",
+          "label": "30+ days, SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 1,
+          "n": 1282,
+          "observed_no_shows": 387,
+          "predicted_prob": 0.27576,
+          "observed_rate": 0.30187,
+          "gap": 0.02611
+        }
+      ]
+    },
+    "stratified_beta_binomial": {
+      "n": 22105,
+      "log10_likelihood": -4333.31,
+      "mean_log10_likelihood": -0.19603,
+      "brier_score": 0.14678,
+      "average_gap": 7e-05,
+      "calibration_status": "calibrated",
+      "calibration_bins": [
+        {
+          "key": "0 days|sms=0",
+          "label": "0 days, No SMS",
+          "lead_bucket": "0 days",
+          "sms_received": 0,
+          "n": 7712,
+          "observed_no_shows": 358,
+          "predicted_prob": 0.04651,
+          "observed_rate": 0.04642,
+          "gap": 9e-05
+        },
+        {
+          "key": "1-7 days|sms=0",
+          "label": "1-7 days, No SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 0,
+          "n": 4128,
+          "observed_no_shows": 1006,
+          "predicted_prob": 0.24366,
+          "observed_rate": 0.2437,
+          "gap": 5e-05
+        },
+        {
+          "key": "1-7 days|sms=1",
+          "label": "1-7 days, SMS",
+          "lead_bucket": "1-7 days",
+          "sms_received": 1,
+          "n": 2310,
+          "observed_no_shows": 549,
+          "predicted_prob": 0.23766,
+          "observed_rate": 0.23766,
+          "gap": 0.0
+        },
+        {
+          "key": "8-30 days|sms=0",
+          "label": "8-30 days, No SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 0,
+          "n": 2374,
+          "observed_no_shows": 844,
+          "predicted_prob": 0.35558,
+          "observed_rate": 0.35552,
+          "gap": 6e-05
+        },
+        {
+          "key": "8-30 days|sms=1",
+          "label": "8-30 days, SMS",
+          "lead_bucket": "8-30 days",
+          "sms_received": 1,
+          "n": 3505,
+          "observed_no_shows": 1021,
+          "predicted_prob": 0.29128,
+          "observed_rate": 0.2913,
+          "gap": 2e-05
+        },
+        {
+          "key": "30+ days|sms=0",
+          "label": "30+ days, No SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 0,
+          "n": 794,
+          "observed_no_shows": 298,
+          "predicted_prob": 0.37531,
+          "observed_rate": 0.37531,
+          "gap": 0.0
+        },
+        {
+          "key": "30+ days|sms=1",
+          "label": "30+ days, SMS",
+          "lead_bucket": "30+ days",
+          "sms_received": 1,
+          "n": 1282,
+          "observed_no_shows": 387,
+          "predicted_prob": 0.30214,
+          "observed_rate": 0.30187,
+          "gap": 0.00027
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Raw and generated CSV data (re-download from Kaggle; see SOURCES.md)
+data/*.csv
+
+# Large media & rendered video outputs (attach MP4 to a GitHub Release or embed via GitHub editor)
+video-studio/public/*.wav
+video-studio/public/*.mp3
+video-studio/out/*.mp4
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
