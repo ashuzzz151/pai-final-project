@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/414a743a-3c63-402c-b9e2-f0d80629912c
-
 # The SMS Paradox: Missed Appointments & Safe Clinic Overbooking
 
 ![The SMS Paradox: Safe Clinic Overbooking Thumbnail](./video-studio/out/thumbnail-6k.png)
@@ -30,6 +26,8 @@ Built as a final project for **Stanford's Probability for AI** course, this proj
 ## Video Explainer (59s)
 
 A 60-second animated explainer built programmatically with **Remotion** walks through the problem, the Simpson's Paradox reveal, the interactive overbooking simulator, and locked test set calibration.
+
+https://github.com/user-attachments/assets/414a743a-3c63-402c-b9e2-f0d80629912c
 
 ---
 
